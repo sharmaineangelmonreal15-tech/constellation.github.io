@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Constellation Wonders</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Quicksand&display=swap" rel="stylesheet">
+  <style>
+       * {
+      text-decoration: none;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: radial-gradient(circle at top, #0b1d38, #050d1f);
+      color: white;
+    }
+
+    .navbar {
+      background: linear-gradient(to bottom, #101c3c, #050d1f);
+      padding: 10px 20px;
+    }
+
+    .navdiv {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 70px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    ul {
+      display: flex;
+    }
+
+    li {
+      list-style: none;
+      margin-left: 25px;
+    }
+
+    li a {
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      transition: color 0.3s;
+      cursor: pointer;
+    }
+
+    li a:hover {
+      color: #87cefa;
+    }
+
+    .banner img {
+      width: 100%;
+      max-width: 1600px;
+      height: 550px;
+      object-fit: cover;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .footer {
+      background-color: #0a0f2a;
+      text-align: center;
+      padding: 20px 0;
+    }
+
+    .social-icons {
+      margin-bottom: 10px;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 20px;
+      margin: 0 10px;
+      transition: color 0.3s;
+    }
+
+    .social-icons a:hover {
+      color: #87cefa;
+    }
+
+    .about-section {
+      display: none;
+      background: #101c3c;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .about-section h2 {
+      font-size: 36px;
+      color: #ffffff;
+      margin-bottom: 20px;
+      font-family: 'Orbitron', sans-serif;
+    }
+
+    .about-section img {
+      width: 300px;
+      height: auto;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 20px #87cefa;
+    }
+
+    .about-section p {
+      max-width: 800px;
+      margin: 0 auto 20px;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #d0e3ff;
+    }
+
+    .about-section ul {
+      list-style-type: disc;
+      margin: 20px auto;
+      max-width: 600px;
+      text-align: left;
+      padding-left: 20px;
+    }
+
+    .about-section ul li {
+      margin-bottom: 10px;
+      font-size: 17px;
+      color: #c3d9ff;
+    }
+    body {
+  font-family: 'Quicksand', sans-serif;
+  background: radial-gradient(circle at top, #0b1d38, #050d1f);
+  color: white;
+}
+
+.navbar {
+  background: linear-gradient(to bottom, #101c3c, #050d1f);
+  padding: 10px 20px;
+}
+
+.navdiv {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 70px;
+  height: auto;
+  margin-right: 10px;
+}
+
+ul {
+  display: flex;
+}
+
+li {
+  list-style: none;
+  margin-left: 25px;
+}
+
+li a {
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+li a:hover {
+  color: #87cefa;
+}
+
+
+#constellation {
+  display: none;
+  padding: 40px;
+  background: #0a0a2a;
+  color: white;
+  text-align: center;
+}
+
+
+.constellation-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.constellation-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 15px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.constellation-card:hover {
+  transform: scale(1.05);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.constellation-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.constellation-card h3 {
+  font-family: 'Orbitron', sans-serif;
+  margin-bottom: 5px;
+}
+
+.constellation-card p {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer {
+  background-color: #0a0f2a;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.social-icons {
+  margin-bottom: 10px;
+}
+
+.social-icons a {
+  color: white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #87cefa;
+}
+
+@media (max-width: 1024px) {
+  .navdiv {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  ul {
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+  li {
+    margin: 10px 15px;
+  }
+
+  .banner img {
+    height: auto;
+  }
+
+  .constellation-container {
+    gap: 15px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .navdiv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  li {
+    margin: 10px 0;
+  }
+
+  .about-section h2,
+  #contacts h2 {
+    font-size: 28px;
+  }
+
+  .about-section p {
+    font-size: 16px;
+  }
+
+  .constellation-card {
+    width: 90%;
+  }
+
+  .contact-form, .contact-info {
+    flex: 1 1 100%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .logo img {
+    width: 50px;
+  }
+
+  li a {
+    font-size: 16px;
+  }
+
+  .about-section img {
+    max-width: 100%;
+  }
+
+  .about-section p {
+    font-size: 15px;
+  }
+
+  .constellation-card img {
+    height: 120px;
+  }
+
+  .contact-form button {
+    width: 100%;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navdiv">
+      <div class="logo">
+        <img src="stars-logo.png" alt="Constellation Logo">
+      </div>
+      <ul>
+        <li><a onclick="showSection('home')">Home</a></li>
+        <li><a onclick="showSection('about')">About</a></li>
+       <li><a onclick="showSection('constellation')">Constellation</a></li>
+       <li><a onclick="showSection('contacts')">Contacts</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div id="home" class="banner">
+    <img src="BANNER.jpg" alt="Starry Sky Banner">
+  </div>
+
+  </div>
+  </nav>
+<div id="about" class="about-section">
+  <h2>About Constellations</h2>
+  <img src="about-constellation.jpg" alt="Constellation Illustration">
+
+  <p>
+    Constellations are patterns of stars in the sky that humans have observed and named for thousands of years. 
+    They tell stories from ancient myths and help us locate celestial objects.
+  <span id="more-text" style="display: none;">
+  These stellar groupings serve both scientific and cultural purposes, 
+  from guiding early sailors to providing inspiration in astronomy and art. 
+  Many cultures across the world developed their own constellation stories, 
+  often linking them to gods, animals, or legendary heroes. 
+
+  In ancient civilizations such as Babylon, Greece, China, and Egypt, constellations 
+  were deeply tied to myths and legends. The Greeks, for example, connected Orion, 
+  the hunter, to stories of courage and tragedy, while the Egyptians aligned certain 
+  constellations with the rising of the Nile River, which marked the beginning of 
+  their agricultural cycle. In China, star patterns were grouped differently, forming 
+  part of their own sky traditions that influenced festivals, rituals, and calendars.
+
+  Constellations were not only symbolic but also practical. Before the invention of 
+  modern navigation tools, sailors and travelers used the stars to guide their journeys 
+  across oceans and deserts. Polaris, the North Star, became especially important, 
+  as it remained almost fixed in the northern sky and helped explorers determine 
+  direction and latitude. For thousands of years, constellations served as a natural 
+  compass for people traveling long distances.
+
+  In farming societies, constellations also acted as seasonal markers. The appearance 
+  of certain star groups in the night sky signaled the arrival of planting or 
+  harvesting seasons. This connection between the heavens and the Earth made the 
+  stars an essential part of human survival and tradition.
+
+  Beyond farming and travel, constellations also influenced religion, philosophy, and 
+  even medicine. Ancient healers sometimes believed that the position of stars and 
+  constellations could affect health and personality. Astrological systems were 
+  created, linking constellations with the zodiac signs that many people still 
+  recognize today. Although astrology and astronomy are very different fields, 
+  both grew from the same human desire to understand the stars.
+
+  Today, modern astronomy recognizes 88 official constellations that cover the entire 
+  night sky. Each constellation has defined boundaries, helping astronomers map stars, 
+  galaxies, and planets with precision. They are used in scientific observations, 
+  space exploration, and even in tracking satellites. Despite these modern uses, the 
+  stories behind constellations continue to inspire art, literature, and imagination.
+
+  Constellations also play an important role in education and science communication. 
+  Teachers use them to introduce students to the wonders of the universe, while 
+  planetariums and space museums recreate the night sky to spark curiosity in people 
+  of all ages. Amateur astronomers still rely on constellations as guides when they 
+  observe deep-sky objects through telescopes.
+
+  In popular culture, constellations appear in books, movies, and artworks as symbols 
+  of destiny, mystery, and adventure. They remind us that the night sky has always 
+  been a canvas for human imagination. Even in today’s modern world of technology, 
+  people still look up at the stars for inspiration, peace, and wonder.
+
+  Looking at constellations reminds us that humanity has always been curious about 
+  the universe. They connect us to the wisdom of ancient civilizations while also 
+  guiding our pursuit of knowledge in modern science. Whether viewed as mythological 
+  symbols or astronomical tools, constellations remain a timeless bridge between 
+  culture, history, and the mysteries of the cosmos.
+</span>
+<br>
+
+
+  <button id="readMoreBtn" onclick="toggleReadMore()">Read More</button>
+</div>
+
+<script>
+  function toggleReadMore() {
+    let moreText = document.getElementById("more-text");
+    let btn = document.getElementById("readMoreBtn");
+
+    if (moreText.style.display === "none") {
+      moreText.style.display = "inline";
+      btn.textContent = "Read Less";
+    } else {
+      moreText.style.display = "none";
+      btn.textContent = "Read More";
+    }
+  }
+</script>
+
+<style>
+  #about {
+    text-align: center;
+    max-width: 800px;
+    margin: 50px auto;
+    
+  }
+  .about-section p {
+  text-align: justify;
+  line-height: 1.6; 
+}
+
+  #about img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+  }
+
+  #about button {
+    display: block;    
+    margin: 20px auto;
+    margin-top: 10px;
+    padding: 8px 16px;
+    border: none;
+    background: #4a90e2;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    
+  }
+
+  #about button:hover {
+    background: #357abd;
+  }
+</style>
+
+
+<section id="constellation" style="display:none;">
+  <h2>Constellation</h2>
+  <div class="constellation-container">
+
+    <div class="constellation-card">
+      <img src="orion.jpg" alt="Orion">
+      <h3>Orion</h3>
+      <p>The Hunter constellation visible in winter skies.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="ursa-major.jpg" alt="Ursa Major">
+      <h3>Ursa Major</h3>
+      <p>Known as the Great Bear, includes the Big Dipper.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="cassiopeia.jpg" alt="Cassiopeia">
+      <h3>Cassiopeia</h3>
+      <p>Recognizable for its W-shaped pattern of stars.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="ursa-minor.jpg" alt="Ursa Minor">
+      <h3>Ursa Minor</h3>
+      <p>Home of Polaris, the North Star.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="leo.jpg" alt="Leo">
+      <h3>Leo</h3>
+      <p>The Lion constellation, visible in spring.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="taurus.jpg" alt="Taurus">
+      <h3>Taurus</h3>
+      <p>Includes the bright star Aldebaran and the Pleiades cluster.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="gemini.jpg" alt="Gemini">
+      <h3>Gemini</h3>
+      <p>Represents the twins Castor and Pollux.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="aries.jpg" alt="Aries">
+      <h3>Aries</h3>
+      <p>The Ram constellation of the zodiac.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="scorpius.jpg" alt="Scorpius">
+      <h3>Scorpius</h3>
+      <p>Resembles a scorpion, includes the red star Antares.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="sagittarius.jpg" alt="Sagittarius">
+      <h3>Sagittarius</h3>
+      <p>Shaped like a teapot, points to the Milky Way’s center.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="capricornus.jpeg" alt="Capricornus">
+      <h3>Capricornus</h3>
+      <p>Known as the Sea-Goat, part of the zodiac.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="aquarius.jpg" alt="Aquarius">
+      <h3>Aquarius</h3>
+      <p>The Water-Bearer constellation of the zodiac.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="pisces.jpg" alt="Pisces">
+      <h3>Pisces</h3>
+      <p>Represents two fishes tied together by a cord.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="cancer.jpg" alt="Cancer">
+      <h3>Cancer</h3>
+      <p>The Crab constellation, faint but part of the zodiac.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="virgo.jpg" alt="Virgo">
+      <h3>Virgo</h3>
+      <p>The Maiden constellation, includes bright star Spica.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="libra.jpg" alt="Libra">
+      <h3>Libra</h3>
+      <p>Symbolizes the Scales, a zodiac constellation.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="canis-major.jpg" alt="Canis Major">
+      <h3>Canis Major</h3>
+      <p>Contains Sirius, the brightest star in the night sky.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="canis-minor.jpg" alt="Canis Minor">
+      <h3>Canis Minor</h3>
+      <p>Includes the bright star Procyon.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="cygnus.jpg" alt="Cygnus">
+      <h3>Cygnus</h3>
+      <p>The Swan constellation, lies along the Milky Way.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="lyra.png" alt="Lyra">
+      <h3>Lyra</h3>
+      <p>Contains Vega, one of the brightest stars.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="pegasus.png" alt="Pegasus">
+      <h3>Pegasus</h3>
+      <p>Named after the winged horse of Greek mythology.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="andromeda.jpg" alt="Andromeda">
+      <h3>Andromeda</h3>
+      <p>Contains the Andromeda Galaxy, our nearest neighbor.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="perseus.jpg" alt="Perseus">
+      <h3>Perseus</h3>
+      <p>Hero constellation, linked with the Perseid meteor shower.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="hercules.jpg" alt="Hercules">
+      <h3>Hercules</h3>
+      <p>Large constellation, includes the Hercules Cluster.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="ophiuchus.jpeg" alt="Ophiuchus">
+      <h3>Ophiuchus</h3>
+      <p>The Serpent-Bearer, sometimes called the 13th zodiac sign.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="auriga.jpg" alt="Auriga">
+      <h3>Auriga</h3>
+      <p>The Charioteer constellation, includes Capella.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="centaurus.jpg" alt="Centaurus">
+      <h3>Centaurus</h3>
+      <p>Large southern constellation, includes Alpha Centauri.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="crux.jpeg" alt="Crux">
+      <h3>Crux</h3>
+      <p>The Southern Cross, a famous guide for navigation.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="draco.jpg" alt="Draco">
+      <h3>Draco</h3>
+      <p>A long dragon-shaped constellation winding around Ursa Minor.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="phoenix.jpg" alt="Phoenix">
+      <h3>Phoenix</h3>
+      <p>A southern constellation named after the mythical bird.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="vela.jpg" alt="Vela">
+      <h3>Vela</h3>
+      <p>The Sails constellation, part of the old Argo Navis.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="carina.png" alt="Carina">
+      <h3>Carina</h3>
+      <p>Contains Canopus, the second-brightest star in the sky.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="pavo.png" alt="Pavo">
+      <h3>Pavo</h3>
+      <p>The Peacock constellation in the southern hemisphere.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="grus.png" alt="Grus">
+      <h3>Grus</h3>
+      <p>The Crane constellation, visible in the southern sky.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="hydra.jpg" alt="Hydra">
+      <h3>Hydra</h3>
+      <p>The largest constellation, representing a water serpent.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="serpens.jpg" alt="Serpens">
+      <h3>Serpens</h3>
+      <p>The only constellation divided into two parts: Serpens Caput and Serpens Cauda.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="corona-borealis.jpg" alt="Corona Borealis">
+      <h3>Corona Borealis</h3>
+      <p>The Northern Crown, shaped like a semicircle of stars.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="corona-australis.jpg" alt="Corona Australis">
+      <h3>Corona Australis</h3>
+      <p>The Southern Crown, a small constellation in the south.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="delphinus.jpg" alt="Delphinus">
+      <h3>Delphinus</h3>
+      <p>The Dolphin constellation, small but easy to spot.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="equuleus.jpg" alt="Equuleus">
+      <h3>Equuleus</h3>
+      <p>The Little Horse, one of the smallest constellations.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="lupus.webp" alt="Lupus">
+      <h3>Lupus</h3>
+      <p>The Wolf constellation, located near Centaurus.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="monoceros.jpg" alt="Monoceros">
+      <h3>Monoceros</h3>
+      <p>The Unicorn constellation, faint but rich in nebulae.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="triangulum.jpg" alt="Triangulum">
+      <h3>Triangulum</h3>
+      <p>Named for its simple three-star triangular shape.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="lacerta.png" alt="Lacerta">
+      <h3>Lacerta</h3>
+      <p>The Lizard constellation, faint but zig-zag shaped.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="camelopardalis.jpg" alt="Camelopardalis">
+      <h3>Camelopardalis</h3>
+      <p>The Giraffe constellation, large but dim.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="sextans.jpg" alt="Sextans">
+      <h3>Sextans</h3>
+      <p>Represents an astronomical instrument, the sextant.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="caelum1.png" alt="Caelum">
+      <h3>Caelum</h3>
+      <p>The Chisel constellation, small and faint.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="fornax.jpg" alt="Fornax">
+      <h3>Fornax</h3>
+      <p>The Furnace, introduced in the 18th century.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="horologium.png" alt="Horologium">
+      <h3>Horologium</h3>
+      <p>The Clock constellation, named by Lacaille.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="microscopium.jpg" alt="Microscopium">
+      <h3>Microscopium</h3>
+      <p>Represents the microscope, a modern constellation.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="octans.png" alt="Octans">
+      <h3>Octans</h3>
+      <p>Holds the south celestial pole, though with faint stars.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="reticulum.png" alt="Reticulum">
+      <h3>Reticulum</h3>
+      <p>Represents a reticle, used in telescopes.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="telescopium.jpg" alt="Telescopium">
+      <h3>Telescopium</h3>
+      <p>A constellation honoring the telescope.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="volans.jpg" alt="Volans">
+      <h3>Volans</h3>
+      <p>The Flying Fish constellation of the southern skies.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="apus.jpg" alt="Apus">
+      <h3>Apus</h3>
+      <p>The Bird of Paradise constellation.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="chamaeleon.jpg" alt="Chamaeleon">
+      <h3>Chamaeleon</h3>
+      <p>Named after the chameleon, located near the south pole.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="dorado.webp" alt="Dorado">
+      <h3>Dorado</h3>
+      <p>Contains part of the Large Magellanic Cloud.</p>
+    </div>
+
+        <div class="constellation-card">
+      <img src="anis.jpg" alt="Antlia">
+      <h3>Antlia</h3>
+      <p>The Air Pump constellation, faint and modern.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="mensa.jpg" alt="Mensa">
+      <h3>Mensa</h3>
+      <p>Located near the Large Magellanic Cloud, very faint.</p>
+    </div>
+
+    <div class="constellation-card">
+      <img src="indus.jpg" alt="Indus">
+      <h3>Indus</h3>
+      <p>Represents an Indian, created in the 16th century.</p>
+    </div>
+
+  </div>
+</section>
+
+  <section id="contacts" style="display:none;">
+  <h2>Contact Us</h2>
+  <div class="contacts-container">
+  
+    <div class="contact-form">
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="6" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="contact-info">
+      <h3>Get in Touch</h3>
+      <p><i class="fas fa-map-marker-alt"></i> Starry Sky Street, Galaxy City</p>
+      <p><i class="fas fa-envelope"></i> contact@constellationwonders.com</p>
+      <p><i class="fas fa-phone"></i> +63 912 345 6789</p>
+
+      <div class="info-social">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+<style>
+#contacts {
+  padding: 50px 20px;
+  background: #0b1635;
+  text-align: center;
+}
+
+#contacts h2 {
+  font-size: 36px;
+  color: #87cefa;
+  margin-bottom: 30px;
+  font-family: 'Orbitron', sans-serif;
+}
+
+.contacts-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.contact-form, .contact-info {
+  flex: 1 1 400px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(135, 206, 250, 0.2);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  background: #050d1f;
+  border: 1px solid #87cefa;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 10px #4a90e2;
+}
+
+.contact-form button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #357abd;
+}
+
+.contact-info h3 {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #d0e3ff;
+}
+
+.contact-info i {
+  margin-right: 10px;
+  color: #87cefa;
+}
+
+.info-social {
+  margin-top: 20px;
+}
+
+.info-social a {
+  color: white;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.info-social a:hover {
+  color: #87cefa;
+}
+</style>
+  <footer class="footer">
+   <div class="social-icons">
+  <a href="https://www.facebook.com/NASA/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+  <a href="https://www.instagram.com/nasa/" target="_blank"><i class="fab fa-instagram"></i></a>
+  <a href="https://twitter.com/NASA" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+    <p>This Website is for project purposes only </p>
+  </footer>
+
+  <script>
+    function showSection(section) {
+      document.getElementById("home").style.display = section === 'home' ? 'block' : 'none'
+      document.getElementById("about").style.display = section === 'about' ? 'block' : 'none'
+      document.getElementById("constellation").style.display = section === 'constellation' ? 'block' : 'none'
+      document.getElementById("contacts").style.display = section === 'contacts' ? 'block' : 'none'
+    }
+
+    showSection('home');
+  </script>
+
+</body>
+</html>
